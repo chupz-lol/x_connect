@@ -1,0 +1,29 @@
+name: x_connect
+description: "Integrate X (Twitter) OAuth 2.0 PKCE authentication into Flutter Web apps."
+version: 0.1.0
+platforms:
+  web:
+
+repository: https://github.com/chupz-lol/x_connect
+homepage: https://chupz.lol/
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  web: ^1.1.2
+  crypto: ^3.0.8
+  flutter_svg: ^2.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/images/
